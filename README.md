@@ -35,8 +35,9 @@
 
 ## 👨‍🎓 Team Members
 - Krishna Goswami (Team Lead + Developer)
-- Priyanshu Goswami
-- Vaishali Sharma
+- Priyanshu Goswami (Report)
+- Vaishali Sharma (Reseach)
+- Kapil (PPT and Analysis)
 
 
 Supervisor: **Dr. Adithya Nukala**, COER University, Uttarakhand
@@ -53,5 +54,5 @@ Supervisor: **Dr. Adithya Nukala**, COER University, Uttarakhand
 
 ## 📞 Contact
 **Krishna Goswami**  
-GitHub: _add link_  
-LinkedIn: _add link_
+GitHub: https://github.com/krishhna22 
+LinkedIn: https://www.linkedin.com/in/krishna2goswami/
