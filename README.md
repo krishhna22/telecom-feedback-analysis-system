@@ -1,58 +1,99 @@
-# Telecom Consumer Experience Analysis System
+# 📡 Telecom Consumer Experience Analysis System
 
-📡 A Streamlit-powered project that collects and analyzes telecom user feedback related to network coverage, data speed, call quality, billing clarity, customer support experience, and TRAI/MNP awareness.
-
----
-
-## 🚀 Features
-
-- User-friendly feedback form using Streamlit
-- Awareness-based questions using telecom research
-- Feedback stored in CSV database
-- Visual dashboards using Plotly
-- Auto insights: Top issues, average service scores
-- Local & cloud deployment ready
+A web-based system that collects, analyzes, and visualizes user feedback related to telecom services in India.  
+Developed as a research-based project to study user satisfaction, service quality, and awareness of TRAI/MNP rules.
 
 ---
 
-## 🛠 Technologies
+## 🎯 Problem Statement
+Consumers face issues such as:
+- Unstable network connectivity
+- Slow or fluctuating data speeds
+- Frequent call drops
+- Lack of clarity in billing
+- Poor customer support  
+- Low awareness about TRAI rules and consumer rights
 
-- Python
-- Streamlit
-- Pandas
-- Plotly
-- CSV storage (future upgrade → SQL DB)
+📌 There is **no structured dataset** available to track these user challenges effectively.
+
+---
+
+## 🛠 Technologies Used
+
+| Layer | Tool |
+|------|------|
+| Frontend | Streamlit (Python UI Framework) |
+| Backend | Python |
+| Data Storage | CSV (Planned migration to SQL) |
+| Data Analysis | Pandas, Plotly Charts |
+| Deployment | Local / Streamlit Cloud (Future Scope) |
+
+---
+
+## ✨ Features
+
+✔ User-friendly web form for feedback collection  
+✔ Stores responses in CSV format  
+✔ Interactive dashboard with visual analytics  
+✔ Awareness-based questions (TRAI / MNP)  
+✔ Timestamp tracking for every submission  
+✔ Research content included inside application  
+✔ Export collected data for external analysis  
 
 ---
 
 ## 📊 Dashboard Insights
 
-- Operator performance comparison
-- Most common telecom issues
-- Satisfaction metrics overview
+The dashboard provides metrics on:
+- User satisfaction across operators
+- Most reported telecom issues
+- Awareness levels (TRAI and MNP rules)
+- Comparison of service ratings per operator
 
 ---
 
-## 👨‍🎓 Team Members
-- Krishna Goswami (Team Lead + Developer)
-- Priyanshu Goswami (Report)
-- Vaishali Sharma (Reseach)
-- Kapil (PPT and Analysis)
-
-
-Supervisor: **Dr. Adithya Nukala**, COER University, Uttarakhand
-
+## 📁 Project Structure
+📂 Telecom-Consumer-Experience-Analysis
+│
+├── telecom_app_final.py # Main Streamlit app
+├── telecom_feedback_data.csv # User feedback data
+├── README.md # This file
 ---
 
-## 📌 Future Enhancements
-- Sentiment Analysis
-- Cloud deployment
-- Admin authentication
-- Export Insights PDF
+🚀 Future Enhancements
 
----
+Sentiment Analysis on user comments
+Secure Admin Login
+Cloud-based deployment
+Geo-location based telecom performance heatmaps
+Extend database to SQL
+Auto PDF Report Generation
+
+👨‍💻 Team Members
+
+Krishna Goswami (Team Lead, Developer)
+Priyanshu Goswami (Presentation & Research)
+Vaishali Sharma (Survey & Questionnaire Design)
+Kapil (Documentation & Analysis)
+
+🧑‍🏫 Supervisor: Dr. Adithya Nukala
+
 
 ## 📞 Contact
 **Krishna Goswami**  
 GitHub: https://github.com/krishhna22 
 LinkedIn: https://www.linkedin.com/in/krishna2goswami/
+
+
+## ▶️ How to Run Locally
+
+```bash
+git clone YOUR_REPO_LINK_HERE
+cd Telecom-Consumer-Experience-Analysis
+python -m streamlit run telecom_app_final.py
+
+
+
+
+
+
